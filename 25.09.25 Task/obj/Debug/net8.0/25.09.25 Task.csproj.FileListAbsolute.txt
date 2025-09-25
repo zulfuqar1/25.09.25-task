@@ -1,0 +1,22 @@
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\bin\Debug\net8.0\25.09.25 Task.exe
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\bin\Debug\net8.0\25.09.25 Task.deps.json
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\bin\Debug\net8.0\25.09.25 Task.runtimeconfig.json
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\bin\Debug\net8.0\25.09.25 Task.dll
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\bin\Debug\net8.0\25.09.25 Task.pdb
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\obj\Debug\net8.0\25.09.25 Task.csproj.AssemblyReference.cache
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\obj\Debug\net8.0\25.09.25 Task.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\obj\Debug\net8.0\25.09.25 Task.AssemblyInfoInputs.cache
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\obj\Debug\net8.0\25.09.25 Task.AssemblyInfo.cs
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\obj\Debug\net8.0\25.09.25 Task.csproj.CoreCompileInputs.cache
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\obj\Debug\net8.0\25.09.25.AC9557EE.Up2Date
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\obj\Debug\net8.0\25.09.25 Task.dll
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\obj\Debug\net8.0\refint\25.09.25 Task.dll
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\obj\Debug\net8.0\25.09.25 Task.pdb
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\obj\Debug\net8.0\25.09.25 Task.genruntimeconfig.cache
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\25.09.25 Task\25.09.25 Task\obj\Debug\net8.0\ref\25.09.25 Task.dll
